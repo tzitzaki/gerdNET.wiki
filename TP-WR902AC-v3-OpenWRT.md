@@ -33,6 +33,20 @@
 ## set up multi WAN
 * install luci-app-mwan3
 
+### Network -> Load Balancing
+* Interfaces (delete everything present)
+  * create two new interfaces with names of different WAN-adapter (e.g. **bullet** & **lte**)
+  * enter addresses to ping to decide whether the interface is online, e.g. 8.8.8.8 / 8.8.4.4
+  * assign the previously defined metrics (10/20)
+* Members (delete everything present)
+  * create two new members with the adapter names (e.g. **bullet_member** & **lte_member**)
+  * metric defines the priority (smaller = higher priority, e.g. bullet_member **1** & lte_member **2**)
+  * weight defines the desired load bancing for equal weight (set to **1** for 100%)
+* Policies (delete everything present)
+  * create new policy, e.g. **load_balanced** & assign members, last resort: unreachable (reject)
+* Rules
+  * assign newly created policy to the present rules
+
 ## set up dynamic DNS (DDNS)
 * install luci-app-ddns
 
