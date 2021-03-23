@@ -104,3 +104,6 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
       * Source Zone: guest
       * Destination Zone: lan
       * Action: reject
+
+## assign buttons / slider
+* install slide-switch
