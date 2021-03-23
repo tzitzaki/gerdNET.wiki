@@ -68,3 +68,37 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 ## assign static IPs
 * Network -> DHCP and DNS -> Static Leases
 
+## Guest WiFi
+* Network - > Wireless -> Add
+  * AP (ESSID, security), Network: **guest** (create)
+* Network -> Interfaces > Edit **GUEST**
+  * General Settings
+    * switch protocol: static IP (192.168.178.1/24)
+  * DHCP Server: enable
+  * Firewall
+    * **guest** (create)
+* Network -> Firewall -> Edit **guest** zone
+  * Input: reject, Output: accept, Forwarding: reject
+  * **enable** Masquerading
+  * Allow forward to destination zones: **wan**
+* Network -> Firewall -> Traffic Rules (add three:)
+  * GUEST DHCP
+    * General Settings
+      * Protocol: UDP
+      * Source Zone: guest
+      * Destination Zone: device input
+      * Destination Port: 67-68
+      * Action: accept
+  * GUEST DNS
+    * General Settings
+      * Protocol: TCP & UDP
+      * Source Zone: guest
+      * Destination Zone: device input
+      * Destination Port: 53
+      * Action: accept
+  * GUEST block LAN
+    * General Settings
+      * Protocol: any
+      * Source Zone: guest
+      * Destination Zone: lan
+      * Action: reject
