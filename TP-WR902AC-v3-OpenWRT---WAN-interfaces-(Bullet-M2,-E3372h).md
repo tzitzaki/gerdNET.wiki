@@ -76,6 +76,7 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 * Network -> Interfaces > Edit **GUEST**
   * General Settings
     * switch protocol: static IP (192.168.178.1/24)
+    * DNS server: 8.8.8.8, 8.8.4.4, 1.1.1.1, 1.0.0.1
   * DHCP Server: enable
   * Firewall
     * **guest** (create)
