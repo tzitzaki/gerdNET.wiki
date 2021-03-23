@@ -1,3 +1,6 @@
+## flash / debrick
+https://openwrt.org/toh/tp-link/tl-wr902ac_v3
+
 ## reset
 * after successful boot, push reset for min. 10s
 * connect cable via LAN/WAN and open 192.168.1.1
