@@ -63,7 +63,7 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 ### Services -> Dynamic DNS -> advanced settings
 * IP address source [IPv4]: URL
 * URL to detect [IPv4]: http://checkip.dyndns.com
-* Event Network [IPv4]: lan (do not use single WAN interface as it might be down, see multi WAN) 
+* Event Network [IPv4]: **lan** (do not use single WAN interface as it might be down, see [multi WAN](https://github.com/tzitzaki/gerdNET/wiki/TP-WR902AC-v3-OpenWRT#set-up-multi-wan)) 
 
 ## assign static IPs
 * Network -> DHCP and DNS -> Static Leases
