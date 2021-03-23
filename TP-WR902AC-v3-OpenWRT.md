@@ -9,7 +9,7 @@
 ### Services -> Dynamic DNS -> basic settings
 * lookup hostname: desired domain
 * change to provider (e.g. namecheap)
-* domain: desired domain
+* domain: desired domain (no subdomain here)
 * username: @ (or subdomain)
 * password: DynDNS password from namecheap.com -> advanced DNS -> DynDNS code
 
@@ -20,7 +20,7 @@
 
 
 
-## set up E3372h
+## set up Huawei E3372h USB-LTE dongle
 * [doku](https://gist.github.com/bjoern-r/1345e8a17f4acf41006330e688af1441)
   * install kmod-usb-net-cdc-ether
   * install usb-modeswitch
