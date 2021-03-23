@@ -5,6 +5,8 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 * after successful boot, push reset for min. 10s
 * connect cable via LAN/WAN and open 192.168.1.1
 * reset root password
+* update all packages
+  * `opkg update | opkg list-upgradable | cut -f 1 -d ' ' | xargs opkg upgrade`
 
 ## (re)configure lan interface
 * General Settings
