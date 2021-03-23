@@ -6,6 +6,19 @@
 ## set up dynamic DNS (DDNS)
 * install luci-app-ddns
 
+### Services -> Dynamic DNS -> basic settings
+* lookup hostname: desired domain
+* change to provider (e.g. namecheap)
+* domain: desired domain
+* username: @ (or subdomain)
+* password: DynDNS password from namecheap.com -> advanced DNS -> DynDNS code
+
+### Services -> Dynamic DNS -> advanced settings
+* IP address source [IPv4]: URL
+* URL to detect: http://checkip.dyndns.com
+* Event Network [IPv4]: lan (do not use single WAN interface as it might be down, see multi WAN) 
+
+
 ## set up multi WAN
 * install luci-app-mwan3
 
