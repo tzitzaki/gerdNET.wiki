@@ -62,5 +62,6 @@
 * URL to detect [IPv4]: http://checkip.dyndns.com
 * Event Network [IPv4]: lan (do not use single WAN interface as it might be down, see multi WAN) 
 
-
+## assign static IPs
+* Network -> DHCP and DNS -> Static Leases
 
