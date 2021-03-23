@@ -4,7 +4,11 @@
 * reset root password
 
 ## (re)configure lan interface
-
+* General Settings
+  * static IP: 10.161.0.1
+  * subnet: 255.255.255.0
+* Physical Settings
+  * span over both wifi: bridge
 
 ## set up ethernet port (interface) for ubiquiti Bullet M2 HP
 * General Settings
@@ -12,11 +16,11 @@
   * static IP: 10.161.1.1
   * subnet: 255.255.255.0
   * gateway: 10.161.1.2
-  * physical: **eth0.1**
+* Physical Settings: **eth0.1**
 * Advanced Settings:
   * Use gateway metric: 10
 * Firewall Settings:
-  * assign to **wan **zone
+  * assign to **wan** zone
 
 ## set up Huawei E3372h USB-LTE dongle
 * [doku](https://gist.github.com/bjoern-r/1345e8a17f4acf41006330e688af1441)
