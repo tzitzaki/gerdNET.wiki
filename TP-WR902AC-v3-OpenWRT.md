@@ -3,6 +3,32 @@
 * connect cable via LAN/WAN and open 192.168.1.1
 * reset root password
 
+## (re)configure lan interface
+
+
+## set up ethernet port (interface) for ubiquiti Bullet M2 HP
+* General Settings
+  * name: **bullet**
+  * static IP: 10.161.1.1
+  * subnet: 255.255.255.0
+  * gateway: 10.161.1.2
+  * physical: **eth0.1**
+* Advanced Settings:
+  * Use gateway metric: 10
+* Firewall Settings:
+  * assign to **wan **zone
+
+## set up Huawei E3372h USB-LTE dongle
+* [doku](https://gist.github.com/bjoern-r/1345e8a17f4acf41006330e688af1441)
+  * install kmod-usb-net-cdc-ether
+  * install usb-modeswitch
+* create network instance **lte** (physical: eth1) with DHCP (can be accessed via 192.168.8.1 afterwards)
+  * Advanced Settings -> Use Gateway metric: 20
+  * Firewall Settings -> assign to **wan**
+
+## set up multi WAN
+* install luci-app-mwan3
+
 ## set up dynamic DNS (DDNS)
 * install luci-app-ddns
 
@@ -20,13 +46,3 @@
 
 
 
-## set up Huawei E3372h USB-LTE dongle
-* [doku](https://gist.github.com/bjoern-r/1345e8a17f4acf41006330e688af1441)
-  * install kmod-usb-net-cdc-ether
-  * install usb-modeswitch
-* create network instance **lte** (physical: eth1) with DHCP (can be accessed via 192.168.8.1 afterwards)
-  * Advanced Settings -> Use Gateway metric: 20
-  * Firewall Settings -> assign to **wan**
-
-## set up multi WAN
-* install luci-app-mwan3
