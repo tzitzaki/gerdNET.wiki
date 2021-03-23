@@ -15,7 +15,7 @@
 
 ### Services -> Dynamic DNS -> advanced settings
 * IP address source [IPv4]: URL
-* URL to detect: http://checkip.dyndns.com
+* URL to detect [IPv4]: http://checkip.dyndns.com
 * Event Network [IPv4]: lan (do not use single WAN interface as it might be down, see multi WAN) 
 
 
