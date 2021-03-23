@@ -70,7 +70,7 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 ## assign static IPs
 * Network -> DHCP and DNS -> Static Leases
 
-## Guest WiFi
+## Guest WiFi ([loosely](https://openwrt.org/docs/guide-user/network/wifi/guestwifi/start) [followed](https://openwrt.org/docs/guide-user/network/wifi/guestwifi/guestwifi_dumbap))
 * Network - > Wireless -> Add
   * AP (ESSID, security), Network: **guest** (create)
 * Network -> Interfaces > Edit **GUEST**
