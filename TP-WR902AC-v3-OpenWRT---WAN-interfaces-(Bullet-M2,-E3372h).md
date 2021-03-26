@@ -51,7 +51,7 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
   * metric defines the priority (smaller = higher priority, e.g. bullet_member **1** & lte_member **2**)
   * weight defines the desired load bancing for equal weight (set to **1** for 100%)
 * Policies (delete everything present)
-  * create new policy, e.g. **always_online)** & assign members, last resort: unreachable (reject)
+  * create new policy, e.g. **always_online** & assign members, last resort: unreachable (reject)
 * Rules
   * assign newly created policy to the present rules
 
