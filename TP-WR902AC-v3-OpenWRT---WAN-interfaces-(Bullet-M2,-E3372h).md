@@ -18,6 +18,8 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 * General Settings
   * static IP: 10.161.0.1
   * subnet: 255.255.255.0
+* Physical Settings
+  * bridge over WiFis & eth0.1
 
 ### configure vLANs
 * Network -> Switch ([good](https://openwrt.org/docs/guide-user/network/vlan/switch_configuration) [read](https://openwrt.org/docs/guide-user/network/vlan/managed_switch))
