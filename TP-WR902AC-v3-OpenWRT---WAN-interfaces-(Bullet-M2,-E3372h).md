@@ -26,7 +26,7 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
   * CPU should always be tagged? Port should be tagged if it is in multiple VLAN.
   * 1: CPU tagged , Port (LAN) tagged
   * 10: CPU tagged, LAN tagged
-
+  * 69: CPU tagged, LAN tagged
 
 ### set up ethernet port (interface) for ubiquiti Bullet M2 HP
 * General Settings
@@ -93,6 +93,8 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
   * DHCP Server: enable
   * Firewall
     * **guest** (create)
+  * Physical Settings
+    * bridge interfaces: eth0.69 + radio0.network2
 * Network -> Firewall -> Edit **guest** zone
   * Input: reject, Output: accept, Forwarding: reject
   * **enable** Masquerading
