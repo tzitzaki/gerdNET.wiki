@@ -1,3 +1,4 @@
+# OpenWRT
 ## flash / debrick
 https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 
@@ -11,30 +12,37 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
        opkg list-upgradable | cut -f 1 -d ' ' | xargs opkg upgrade
     ```
 
-## (re)configure lan interface
+## network interfaces
+
+### (re)configure lan interface
 * General Settings
   * static IP: 10.161.0.1
   * subnet: 255.255.255.0
-* Physical Settings
-  * span over both wifi: bridge
 
-## set up ethernet port (interface) for ubiquiti Bullet M2 HP
+### configure vLANs
+* Network -> Switch ([good](https://openwrt.org/docs/guide-user/network/vlan/switch_configuration) [read](https://openwrt.org/docs/guide-user/network/vlan/managed_switch))
+  * CPU should always be tagged? Port should be tagged if it is in multiple VLAN.
+  * 1: CPU tagged , Port (LAN) tagged
+  * 10: CPU tagged, LAN tagged
+
+
+### set up ethernet port (interface) for ubiquiti Bullet M2 HP
 * General Settings
   * name: **bullet**
   * static IP: 10.161.1.1
   * subnet: 255.255.255.0
   * gateway: 10.161.1.2
-* Physical Settings: **eth0.1**
+* Physical Settings: **eth0.10**
 * Advanced Settings:
   * Use gateway metric: 10
 * Firewall Settings:
   * assign to **wan** zone
 
-## set up Huawei E3372h USB-LTE dongle
+### set up Huawei E3372h USB-LTE dongle interface
 * [doku](https://gist.github.com/bjoern-r/1345e8a17f4acf41006330e688af1441)
   * install kmod-usb-net-cdc-ether
   * install usb-modeswitch
-* create network instance **lte** (physical: eth1) with DHCP (can be accessed via 192.168.8.1 afterwards)
+* create network instance **lte** (physical: eth1) with DHCP (USB stick can be accessed via 192.168.8.1 afterwards)
   * Advanced Settings -> Use Gateway metric: 20
   * Firewall Settings -> assign to **wan**
 
