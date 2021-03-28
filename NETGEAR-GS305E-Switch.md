@@ -24,7 +24,7 @@
       1. not a member
       2. not a member
       3. not a member
-      4. U (untagged because no trunk, should accept untagged packages)
+      4. T (only untagged if not specified in Bullet M2 Network -> VLAN, then should accept untagged packages)
       5. T (OpenWRT router)
     * VLAN 69 (Guest LAN)
       1. not a member
