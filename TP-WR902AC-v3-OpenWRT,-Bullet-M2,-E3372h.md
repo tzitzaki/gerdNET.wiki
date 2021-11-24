@@ -12,7 +12,21 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
        opkg list-upgradable | cut -f 1 -d ' ' | xargs opkg upgrade
     ```
 
-## network interfaces
+# network 
+
+## DHCP and DNS
+* IPv4
+  * 5.9.164.112 (digitalcourage.de)
+  * 146.255.56.98 (applied-privacy.net)
+  * 8.8.8.8 / 8.8.4.4 (google)
+  * 1.1.1.1 / 1.0.0.1 (cloudfare)
+* IPv6
+  * 2a01:4f8:251:554::2 (digitalcourage.de)
+  * 2a02:1b8:10:234::2 (applied-privacy.net)
+  * 2001:4860:4860::8888 / 2001:4860:4860::8844 (google)
+  * 2606:4700:4700::1111 / 2606:4700:4700::1001 (cloudfare)
+
+## interfaces
 
 ### (re)configure lan interface
 * General Settings
