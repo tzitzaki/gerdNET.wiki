@@ -1,6 +1,7 @@
 # OpenWRT
 ## flash / debrick
 https://openwrt.org/toh/tp-link/tl-wr902ac_v3
+https://openwrt.org/toh/hwdata/gl.inet/gl.inet_gl-mt1300
 
 ## reset
 * after successful boot, push reset for min. 10s
@@ -137,3 +138,18 @@ https://openwrt.org/toh/tp-link/tl-wr902ac_v3
 
 ## assign buttons / slider
 * install slide-switch
+  * create a file in /etc/hotplug.d/button/ eg. 10-guestwifi
+`#/bin/sh
+if [ "$BUTTON" = "mode-clear" ] ; then
+  if [ "$ACTION" = "pressed" ] ; then
+    logger "Disabling guest wifi"
+    uci set 'wireless.wifinet2.disabled=1'
+  elif [ "$ACTION" = "released" ] ; then
+    logger "Enabling guest wifi"
+    uci set 'wireless.wifinet2.disabled=0'
+  else
+    logger "Unknown action: $ACTION"
+    exit 1
+  fi
+  wifi
+fi`
