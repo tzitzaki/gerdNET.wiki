@@ -1,6 +1,7 @@
 # OpenWRT
 ## flash / debrick
 https://openwrt.org/toh/tp-link/tl-wr902ac_v3
+
 https://openwrt.org/toh/hwdata/gl.inet/gl.inet_gl-mt1300
 
 ## reset
