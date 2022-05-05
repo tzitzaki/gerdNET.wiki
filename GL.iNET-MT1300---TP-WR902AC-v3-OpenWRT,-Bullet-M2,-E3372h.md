@@ -139,7 +139,8 @@ https://openwrt.org/toh/hwdata/gl.inet/gl.inet_gl-mt1300
 ## assign buttons / slider
 * install slide-switch
   * create a file in /etc/hotplug.d/button/ eg. 10-guestwifi
-```#/bin/sh
+```
+#/bin/sh
 if [ "$BUTTON" = "mode-clear" ] ; then
   if [ "$ACTION" = "pressed" ] ; then
     logger "Disabling guest wifi"
@@ -152,4 +153,5 @@ if [ "$BUTTON" = "mode-clear" ] ; then
     exit 1
   fi
   wifi
-fi```
+fi
+```
