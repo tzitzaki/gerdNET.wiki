@@ -137,7 +137,7 @@ https://openwrt.org/toh/hwdata/gl.inet/gl.inet_gl-mt1300
       * Action: reject
 
 ## assign buttons / slider see [docu](https://openwrt.org/docs/guide-user/hardware/hardware.button)
-* install slide-switch
+* install [slide-switch](https://github.com/jefferyto/openwrt-slide-switch)
 * figure out wifi-interface: go to Wireless -> Overview -> edit Guest-Wifi -> change SSID -> Save (NOT apply) -> click on top right 'unsaved changes' to see the internal name (e.g. **wifinet2**)
   * create a file in /etc/hotplug.d/button/ eg. 10-guestwifi
 ```
